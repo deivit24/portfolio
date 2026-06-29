@@ -97,7 +97,7 @@ const EXPERIENCE = [
   },
   {
     start: '2023',
-    end:   null,
+    end:   '2026',
     type:  'work',
     org:   'Aledade',
     role:  'Senior Software / Data Engineer',
@@ -110,12 +110,28 @@ const EXPERIENCE = [
       'Architected and deployed a solution leveraging Snowflake streams with Kafka to generate real-time patient events for the Patient Domain team, enabling timely identification of patients needing outreach from their primary care providers.',
     ],
   },
+  {
+    start: '2026',
+    end:   null,
+    type:  'work',
+    org:   'GovStar',
+    role:  'Senior Software Engineer / Python Generative AI Engineer',
+    loc:   '',
+    bullets: [
+      'Joined GovStar, a tech company specializing in software engineering and consulting for U.S. government agencies and components.',
+      'Building and maintaining a Chat web interface for the Department of Homeland Security (DHS), serving as the primary AI-powered communication tool for agency users.',
+      'Architecting the Python backend and cloud infrastructure powering the DHS chat platform, integrating LiteLLM, OpenAI, and Azure-hosted models into a unified, provider-agnostic AI layer.',
+      'Leading backend projects and engineering initiatives: owning technical decisions, driving architecture discussions, and mentoring teammates across the stack.',
+    ],
+  },
 ]
 
 const SKILLS = [
   'Python',
   'JavaScript',
   'Vue / React',
+  'Generative AI',
+  'LiteLLM',
   'Django / FastAPI',
   'REST APIs',
   'SQL',
