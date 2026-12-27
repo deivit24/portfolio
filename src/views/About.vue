@@ -305,7 +305,8 @@ function selectSkillsTab() {
                 My home base is Austin, TX — but I spend summers in Long Island and
                 make it a point to visit Japan once or twice a year. I founded
                 Armis Financial, build web applications on the side, and currently
-                work at Aledade as a Senior Software Engineer.
+                work at GovStar, a GovCon startup, building an AI chat app for the
+                Department of Homeland Security (DHS).
               </p>
 
               <div class="gap-md" />
@@ -331,9 +332,19 @@ function selectSkillsTab() {
               <p class="bio-body">
                 Thanks to the network I built at P3F, I landed at Aledade as a
                 Senior Software Engineer. With 1,500+ employees and 300+ in
-                Engineering & Product, I work on the data engineering team with
+                Engineering & Product, I worked on the data engineering team with
                 dbt and Snowflake — designing and maintaining the data pipeline
                 from raw data to actionable insights.
+              </p>
+
+              <div class="gap-md" />
+
+              <p class="bio-body">
+                I've since moved on from Aledade to GovStar. I hold a Public
+                Trust clearance and build and maintain an AI chat app for the
+                Department of Homeland Security. It's a much smaller team than
+                I've been on before, and I get to make impactful decisions that
+                shape the product.
               </p>
 
               <div class="gap-md" />
